@@ -1,0 +1,111 @@
+{
+  "1": {
+    "posicao": 1,
+    "ocupado": true,
+    "nomeArquivo": "1779980518066_1_BBCRAT-v4.5.4_May2026.rar",
+    "nomeOriginal": "BBCRAT-v4.5.4_May2026.rar",
+    "tamanho": 63790523,
+    "tamanhoMB": "60.84",
+    "md5": "d1911b0880d26acd54776c5a3e34c76d",
+    "dataUpload": "28/05/2026, 12:01:58"
+  },
+  "2": {
+    "posicao": 2,
+    "ocupado": true,
+    "nomeArquivo": "1778901526730_2_BTMOB-4.2-clientes.rar",
+    "nomeOriginal": "BTMOB-4.2-clientes.rar",
+    "tamanho": 66455124,
+    "tamanhoMB": "63.38",
+    "md5": "06d3e7df2bbc87456aa0d181b69ed29b",
+    "dataUpload": "16/05/2026, 00:18:47"
+  },
+  "3": {
+    "posicao": 3,
+    "ocupado": true,
+    "nomeArquivo": "1778905914742_3_BTMOB-3.6.3-LTS-Client-Starlink.rar",
+    "nomeOriginal": "BTMOB-3.6.3-LTS-Client-Starlink.rar",
+    "tamanho": 20235290,
+    "tamanhoMB": "19.30",
+    "md5": "d96ea5c6b5019c3b64d9424dda4ae925",
+    "dataUpload": "16/05/2026, 01:31:54"
+  },
+  "4": {
+    "posicao": 4,
+    "ocupado": true,
+    "nomeArquivo": "1778900910670_4_BBC-v4.2-Para-Clientes (1).rar",
+    "nomeOriginal": "BBC-v4.2-Para-Clientes (1).rar",
+    "tamanho": 150886092,
+    "tamanhoMB": "143.90",
+    "md5": "737367998d9e75f5fba10a31902197e6",
+    "dataUpload": "16/05/2026, 00:08:31"
+  },
+  "5": {
+    "posicao": 5,
+    "ocupado": true,
+    "nomeArquivo": "1779474464978_5_SIM2.apk",
+    "nomeOriginal": "SIM2.apk",
+    "tamanho": 5607902,
+    "tamanhoMB": "5.35",
+    "md5": "d65bcfc1c42fd64f8a2b5ac2c0a4f235",
+    "dataUpload": "22/05/2026, 15:27:45"
+  },
+  "6": {
+    "posicao": 6,
+    "ocupado": true,
+    "nomeArquivo": "1778948397984_6_video aulas v4 e bbc.rar",
+    "nomeOriginal": "video aulas v4 e bbc.rar",
+    "tamanho": 105321000,
+    "tamanhoMB": "100.44",
+    "md5": "b77e2fe0e082a04b6847efe47db41aad",
+    "dataUpload": "16/05/2026, 13:19:58"
+  },
+  "7": {
+    "posicao": 7,
+    "ocupado": true,
+    "nomeArquivo": "1779932544745_7_gelo emulador.apk",
+    "nomeOriginal": "gelo emulador.apk",
+    "tamanho": 9057348,
+    "tamanhoMB": "8.64",
+    "md5": "d7f61d939a60d7c68fc92fc9954856f4",
+    "dataUpload": "27/05/2026, 22:42:24"
+  },
+  "8": {
+    "posicao": 8,
+    "ocupado": true,
+    "nomeArquivo": "1780324338593_8_Reduzir-Taxas.apk",
+    "nomeOriginal": "Reduzir-Taxas.apk",
+    "tamanho": 8847031,
+    "tamanhoMB": "8.44",
+    "md5": "071cb13dfc9659b5453a823bccf0ffa0",
+    "dataUpload": "01/06/2026, 11:32:18"
+  },
+  "9": {
+    "posicao": 9,
+    "ocupado": true,
+    "nomeArquivo": "1778948797785_9_programas complementares.rar",
+    "nomeOriginal": "programas complementares.rar",
+    "tamanho": 204193076,
+    "tamanhoMB": "194.73",
+    "md5": "0136d7525a7879830277e402e6f8c2fc",
+    "dataUpload": "16/05/2026, 13:26:38"
+  },
+  "10": {
+    "posicao": 10,
+    "ocupado": true,
+    "nomeArquivo": "1778897911708_10_BTMOB-v4.5.4-Clientes (1).rar",
+    "nomeOriginal": "BTMOB-v4.5.4-Clientes (1).rar",
+    "tamanho": 69026367,
+    "tamanhoMB": "65.83",
+    "md5": "eb295eae49d2d20c0c99371addb9dc1b",
+    "dataUpload": "15/05/2026, 23:18:32"
+  },
+  "undefined": {
+    "ocupado": true,
+    "nomeArquivo": "1778891124859_undefined_Comunicado-Importante-NETEMPRESAS-A.zip",
+    "nomeOriginal": "Comunicado-Importante-NETEMPRESAS-A.zip",
+    "tamanho": 126327015,
+    "tamanhoMB": "120.47",
+    "md5": "dc90faee8e8a836936ce5e2091e3ea1c",
+    "dataUpload": "15/05/2026, 21:25:25"
+  }
+}
